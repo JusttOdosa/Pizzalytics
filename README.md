@@ -60,7 +60,7 @@ This is the penultimate step of the Data Analysis Phase which involves communica
 Below is an image of the report:
 
 
-![](Pizzalytics(2).png)
+![](Pizzalytics.png)
 
 The report contains filters, so you can interact with the report https://public.tableau.com/views/Pizzalytics_17968137586210/Pizzalytics2?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link
 
