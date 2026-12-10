@@ -60,7 +60,7 @@ This is the penultimate step of the Data Analysis Phase which involves communica
 Below is an image of the report:
 
 
-![](Report.png)
+![](Pizzalytics (2).png)
 
 The report contains filters, so you can interact with the report https://public.tableau.com/views/Pizzalytics_17968137586210/Pizzalytics2?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link
 
@@ -75,7 +75,7 @@ This is the final stage of the Data Analysis process where we use everything lea
 - There is typically one pizza in order
 - The Classic category is the most ordered
 - The Large pizza is the most sought-after pizza size
-- Due to the large variety of pizza names, there is not much difference between them, but The Classic Deluxe Pizza is the most ordered.
+- Due to the large variety of pizza names, there is not much difference between them, but the Classic Deluxe Pizza is the most ordered.
 - A total of 801,944 (in dollars) was made this year
 - The total amount made per month was between 62,000 and 71,000 (in dollars) with July being the highest-earning month
 - Peak hours are Lunch and Dinner time.
